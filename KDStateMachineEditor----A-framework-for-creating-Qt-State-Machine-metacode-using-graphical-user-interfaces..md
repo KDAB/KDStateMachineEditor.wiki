@@ -1,0 +1,9 @@
+# Introduction
+The KDAB State Machine Editor Library is a framework that can be used to help develop full-featured State Machine Editing graphical user interfaces and tools. Output from such applications is in metacode or QML that can then be used in larger Qt or QtQuick projects.
+
+* [Getting KDStateMachineEditor](https://github.com/KDAB/KDStateMachineEditor/wiki/Getting-KDStateMachineEditor)
+* [Known Issues](https://github.com/KDAB/KDStateMachineEditor/wiki/Known-Issues)
+* [Contact](https://github.com/KDAB/KDStateMachineEditor/wiki/Contact)
+* [Talks and Publications](https://github.com/KDAB/KDStateMachineEditor/wiki/Talks-and-Publications)
+* [APIDOX](http://docs.kdab.com/kdstatemachineeditor) (coming soon)
+
