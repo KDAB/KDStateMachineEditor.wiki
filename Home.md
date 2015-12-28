@@ -5,7 +5,7 @@ The KDAB State Machine Editor Library is a framework that can be used to help de
 
 * [Getting KDStateMachineEditor](https://github.com/KDAB/KDStateMachineEditor/wiki/Getting-KDStateMachineEditor)
 * [Known Issues](https://github.com/KDAB/KDStateMachineEditor/wiki/Known-Issues)
-* [Contact](https://github.com/KDAB/KDStateMachineEditor/wiki/Contact)
+* [Getting Involved](https://github.com/KDAB/KDStateMachineEditor/wiki/Getting_Involved)
 * [Talks and Publications](https://github.com/KDAB/KDStateMachineEditor/wiki/Talks-and-Publications)
 * [APIDOX](http://docs.kdab.com/kdstatemachineeditor)
 
