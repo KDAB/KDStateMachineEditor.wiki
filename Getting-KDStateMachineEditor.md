@@ -2,7 +2,10 @@
 
 ## Download Pre-Compiled Packages
 
-At this time there are no pre-compiled packages available for KDStateMachineEditor. So you'll need to build from source.
+Prebuilt (against Qt5) packages for some popular Linux distributions can be found at:
+https://software.opensuse.org/download.html?project=isv%3AKDAB&package=kdstatemachineeditor
+
+For MacOS, Windows and other Linux distributions you'll need to build from source.
 
 ## Building From Source
 
