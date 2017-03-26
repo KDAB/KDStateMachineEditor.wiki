@@ -3,7 +3,7 @@
 ## Download Pre-Compiled Packages
 
 Prebuilt (against Qt5) packages for some popular Linux distributions can be found at:
-https://software.opensuse.org/download.html?project=isv%3AKDAB&package=kdstatemachineeditor
+https://software.opensuse.org/package/kdstatemachineeditor
 
 For MacOS, Windows and other Linux distributions you'll need to build from source.
 
